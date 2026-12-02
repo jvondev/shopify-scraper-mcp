@@ -1,7 +1,8 @@
 {
   "name": "shopify-scraper-mcp",
   "version": "1.0.0",
-  "description": "MCP server for extracting Shopify product catalogs, variants, pricing, and storefront tech stacks via Apify.",
+  "mcpName": "io.github.jvondev/shopify-scraper-mcp",
+  "description": "MCP server for Shopify product catalogs, variants, pricing, and storefront tech stacks via Apify.",
   "type": "module",
   "main": "cli.js",
   "bin": {

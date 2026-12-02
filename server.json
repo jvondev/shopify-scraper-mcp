@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jvondev/shopify-scraper-mcp",
+  "title": "Shopify Scraper & Store Intelligence: Products, Variants, Inventory & Apps",
+  "description": "MCP server for Shopify product catalogs, variants, pricing, and storefront tech stacks via Apify.",
+  "repository": {
+    "url": "https://github.com/jvondev/shopify-scraper-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "shopify-scraper-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "APIFY_TOKEN",
+          "description": "Apify API token from Console -> Settings -> Integrations",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jvon--shopify-scraper.apify.actor/mcp"
+    }
+  ]
+}

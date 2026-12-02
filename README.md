@@ -1,6 +1,6 @@
 # shopify-scraper-mcp
 
-MCP server for extracting Shopify product catalogs, variants, pricing, and storefront tech stacks via Apify.
+MCP server for Shopify product catalogs, variants, pricing, and storefront tech stacks via Apify.
 
 - Actor page & pricing: [jvon/shopify-scraper](https://apify.com/jvon/shopify-scraper)
 - Transport: Apify Standby HTTP with async run fallback
